@@ -48,7 +48,7 @@
   --warn: #f59e0b;
   --del: #ff4a5e;
   --del-dim: rgba(255, 74, 94, 0.55);
-  --rej: #eb5469;   /* the hero's red as it actually lands on screen (its layered glyphs add up): reject UI uses it so they read as one colour */
+  --rej: #eb5469;   /* the one red for deleted/rejected things: the hero's "Messy requirements" and every reject in the review game */
   --mono: 'IBM Plex Mono', ui-monospace, Menlo, Consolas, monospace;
   --display: 'Syne', 'Helvetica Neue', Arial, sans-serif;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
@@ -278,8 +278,8 @@ footer {
 .dl { position: relative; display: flex; align-items: baseline; gap: 0.12em; overflow: hidden; padding-right: 0.3em; }
 .ln { font-family: var(--mono); font-weight: 400; font-size: 12px; letter-spacing: 0; color: #555; width: 20px; text-align: right; flex: none; margin-right: 0.2em; }
 .sg { font-family: var(--mono); font-weight: 500; font-size: 0.42em; width: 0.7em; flex: none; text-align: center; letter-spacing: 0; align-self: center; }
-.dl-del { --s: 1; color: var(--del-dim); background: linear-gradient(90deg, rgba(255, 74, 94, 0.12), rgba(255, 74, 94, 0) 75%); }
-.dl-del .sg { color: var(--del); }
+.dl-del { --s: 1; color: var(--rej); background: linear-gradient(90deg, rgba(255, 74, 94, 0.12), rgba(255, 74, 94, 0) 75%); }
+.dl-del .sg { color: var(--rej); }
 .dl-del .ln { color: rgba(255, 74, 94, 0.5); }
 .dl-add .ln { color: rgba(200, 255, 0, 0.6); }
 .dl-del .tx { position: relative; }
